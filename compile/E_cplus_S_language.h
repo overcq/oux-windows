@@ -120,7 +120,7 @@ typedef P           *Pp; // Wskaźnik do tablic adresów.
 // I liniowe obsłużenie tego stanu.
 #define U_L(start_expr,state_name)          U_R(start_expr,state_name) = no
 // Albo blokowe.
-#define U_E(start_expr,state_name)          ( U_R(start_expr,state_name) && ( U_L(start_expr,state_name), yes ))
+#define U_E(start_expr,state_name)          ( U_R(start_expr,state_name) && (( U_L(start_expr,state_name)), yes ))
 //------------------------------------------------------------------------------
 // Instrukcja blokowa definicji ‹zdarzenia›.
 #define K(module,event)                     B _K_proc(module,event)( I object )
